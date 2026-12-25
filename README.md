@@ -8,8 +8,8 @@ Prebuilt standalone `update.img` firmware, source patches, and SHA-256 verificat
 - Release page: https://github.com/cdryzun/opi5plus-openharmony-wks55/releases/tag/v6.1lts-wks55-r1
 - Source manifest: https://github.com/cdryzun/opi5p-ohos61-manifest (tag `v6.1lts-wks55-r1`)
 - Artifacts:
-  - `OPI5P-OHOS6.1LTS-WKS55-v6.1lts-r1.img.7z` (`725 MiB`, unpacks to `3.8 GiB` / `4,086,315,594` bytes standalone `OPI5P-OHOS6.1LTS-WKS55-final-update.img`)
-  - `opi5p-ohos61-patches-v6.1lts-r1.tar.gz` (`27 KiB`, unified diffs across all 8 modified repositories)
+  - `OPI5P-OHOS6.1LTS-WKS55-v6.1lts-r1.img.7z` (`724 MiB` / `759,323,355` bytes, unpacks to `3.8 GiB` / `4,086,315,594` bytes standalone `OPI5P-OHOS6.1LTS-WKS55-final-update.img`)
+  - `opi5p-ohos61-patches-v6.1lts-r1.tar.gz` (`27 KiB`, clean text unified diffs across all 8 modified repositories; binary firmware blobs and `librkaiq.z.so` live in the pinned GitHub fork repositories)
   - `SHA256SUMS.txt`
 
 ### Clean-Flash Cold-Boot Verification Status
